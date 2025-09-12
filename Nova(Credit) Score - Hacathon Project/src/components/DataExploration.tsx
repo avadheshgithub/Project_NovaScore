@@ -187,7 +187,7 @@ const DataExploration: React.FC = () => {
       <div className="flex items-center justify-center h-64">
         <div className="flex items-center space-x-2">
           <RefreshCw className="h-6 w-6 animate-spin text-blue-600" />
-          <span className="text-gray-600">Generating dataset...</span>
+          <span className="text-gray-600">Exploring dataset...</span>
         </div>
       </div>
     );
@@ -218,14 +218,6 @@ const DataExploration: React.FC = () => {
           >
             <Upload className="h-4 w-4" />
             <span>{uploadStatus === 'uploading' ? 'Uploading...' : 'Upload CSV'}</span>
-          </button>
-          <button
-            onClick={generateData}
-            disabled={loading}
-            className="flex items-center space-x-2 px-4 py-2 bg-gradient-to-r from-blue-500 to-indigo-600 text-white rounded-lg hover:from-blue-600 hover:to-indigo-700 transition-all duration-200 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5"
-          >
-            <RefreshCw className="h-4 w-4" />
-            <span>Regenerate</span>
           </button>
           <button
             onClick={downloadData}

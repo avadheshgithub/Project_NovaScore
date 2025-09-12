@@ -40,7 +40,7 @@ function generateDataPoint(): DataPoint {
   const avg_rating = Math.round((3.0 + Math.random() * 2.0) * 100) / 100;
   
   // Accident rate (lower values more common)
-  const accident_rate = Math.round(Math.random() * 0.4 * 100) / 100;
+  const consistency = Math.round(Math.random() * 0.4 * 100) / 100;
   
   // Calculate credit score based on features (this is our target variable)
   const credit_score = calculateCreditScore({
